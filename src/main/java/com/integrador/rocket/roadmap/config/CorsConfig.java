@@ -13,7 +13,7 @@ public class CorsConfig implements WebMvcConfigurer {
     public void addCorsMappings(CorsRegistry corsRegistry) {
         corsRegistry.addMapping("/**")
 //                COnfigurar con la variable de entorno para el frontend
-                .allowedOrigins("http://localhost:5173", "https://integrador-2-frontend.vercel.app")
+                .allowedOrigins("http://localhost:5173", "https://integrador-2-frontend.vercel.app", "https://main.d3etz67czvilj0.amplifyapp.com")
                 .allowedMethods("GET", "POST", "PUT", "DELETE", "PATCH", "OPTIONS"
 //                "HEAD", "TRACE", "CONNECT"
                 )
